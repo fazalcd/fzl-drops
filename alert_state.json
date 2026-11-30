@@ -1,5 +1,15 @@
 {
   "date": "2026-11-30",
-  "tiers": {},
+  "tiers": {
+    "ADBE": 2,
+    "IOT": 1,
+    "MH": 3,
+    "NKE": 2,
+    "NOW": 2,
+    "NVDA": 1,
+    "PATH": 2,
+    "QCOM": 1,
+    "UBER": 1
+  },
   "error_notified": false
 }
