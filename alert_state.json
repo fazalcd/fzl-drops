@@ -4,12 +4,13 @@
     "ADBE": 2,
     "IOT": 1,
     "MH": 3,
-    "NKE": 2,
+    "NKE": 3,
     "NOW": 2,
     "NVDA": 1,
-    "PATH": 2,
+    "PATH": 3,
     "QCOM": 1,
-    "UBER": 1
+    "UBER": 1,
+    "DAL": 1
   },
   "error_notified": false
 }
