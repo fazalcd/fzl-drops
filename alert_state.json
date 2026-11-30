@@ -3,14 +3,15 @@
   "tiers": {
     "ADBE": 2,
     "IOT": 1,
-    "MH": 3,
+    "MH": 4,
     "NKE": 3,
     "NOW": 2,
     "NVDA": 1,
     "PATH": 3,
     "QCOM": 1,
     "UBER": 1,
-    "DAL": 1
+    "DAL": 1,
+    "NEM": 1
   },
   "error_notified": false
 }
