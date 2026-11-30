@@ -1,12 +1,5 @@
 {
-  "date": "2026-11-27",
-  "tiers": {
-    "ASTS": 4,
-    "CRWD": 1,
-    "NVDA": 2,
-    "PANW": 3,
-    "ZS": 1,
-    "AMD": 1
-  },
+  "date": "2026-11-30",
+  "tiers": {},
   "error_notified": false
 }
