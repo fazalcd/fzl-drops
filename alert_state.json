@@ -1,21 +1,5 @@
 {
-  "date": "2026-11-30",
-  "tiers": {
-    "ADBE": 3,
-    "IOT": 1,
-    "MH": 4,
-    "NKE": 3,
-    "NOW": 2,
-    "NVDA": 1,
-    "PATH": 4,
-    "QCOM": 4,
-    "UBER": 1,
-    "DAL": 1,
-    "NEM": 1,
-    "AAPL": 1,
-    "CLYM": 1,
-    "NTAP": 2,
-    "MSFT": 1
-  },
+  "date": "2026-12-01",
+  "tiers": {},
   "error_notified": false
 }
