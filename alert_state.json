@@ -12,8 +12,9 @@
     "ORCL": 1,
     "PANW": 3,
     "PATH": 1,
-    "SNDK": 3,
-    "UBER": 1
+    "SNDK": 4,
+    "UBER": 1,
+    "QCOM": 1
   },
   "error_notified": false
 }
