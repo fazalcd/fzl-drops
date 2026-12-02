@@ -8,12 +8,12 @@
     "CRWD": 3,
     "DDOG": 3,
     "GEV": 1,
-    "GOOG": 1,
-    "GOOGL": 1,
+    "GOOG": 2,
+    "GOOGL": 2,
     "INTC": 3,
-    "MRVL": 1,
+    "MRVL": 2,
     "NET": 2,
-    "NOK": 1,
+    "NOK": 2,
     "NTAP": 5,
     "NVDA": 3,
     "ORCL": 2,
@@ -24,7 +24,10 @@
     "SMCI": 2,
     "SMH": 2,
     "SNDK": 5,
-    "ZS": 3
+    "ZS": 3,
+    "META": 1,
+    "NOW": 1,
+    "PATH": 1
   },
   "error_notified": false
 }
