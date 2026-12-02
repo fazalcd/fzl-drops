@@ -1,5 +1,30 @@
 {
   "date": "2026-12-02",
-  "tiers": {},
+  "tiers": {
+    "AMD": 1,
+    "ASTS": 2,
+    "AVAV": 2,
+    "CMC": 1,
+    "CRWD": 3,
+    "DDOG": 3,
+    "GEV": 1,
+    "GOOG": 1,
+    "GOOGL": 1,
+    "INTC": 3,
+    "MRVL": 1,
+    "NET": 2,
+    "NOK": 1,
+    "NTAP": 5,
+    "NVDA": 3,
+    "ORCL": 2,
+    "PANW": 1,
+    "QCOM": 2,
+    "RGTI": 3,
+    "RKLB": 1,
+    "SMCI": 2,
+    "SMH": 2,
+    "SNDK": 5,
+    "ZS": 3
+  },
   "error_notified": false
 }
