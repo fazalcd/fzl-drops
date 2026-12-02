@@ -27,10 +27,11 @@
     "ZS": 3,
     "META": 1,
     "NOW": 2,
-    "PATH": 2,
+    "PATH": 3,
     "ADBE": 1,
     "AVGO": 1,
-    "MSFT": 1
+    "MSFT": 1,
+    "MU": 1
   },
   "error_notified": true
 }
