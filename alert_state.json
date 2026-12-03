@@ -5,16 +5,18 @@
     "AMZN": 2,
     "CLYM": 1,
     "META": 2,
-    "MSFT": 1,
+    "MSFT": 2,
     "NKE": 1,
     "NOW": 5,
     "NVDA": 2,
     "ORCL": 1,
     "PATH": 3,
-    "UBER": 2,
+    "UBER": 3,
     "AAPL": 1,
     "MP": 1,
-    "QCOM": 1
+    "QCOM": 1,
+    "IOT": 1,
+    "LLY": 1
   },
   "error_notified": false
 }
