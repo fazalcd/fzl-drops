@@ -1,5 +1,17 @@
 {
   "date": "2026-12-03",
-  "tiers": {},
+  "tiers": {
+    "ADBE": 3,
+    "AMZN": 2,
+    "CLYM": 1,
+    "META": 1,
+    "MSFT": 1,
+    "NKE": 1,
+    "NOW": 5,
+    "NVDA": 2,
+    "ORCL": 1,
+    "PATH": 2,
+    "UBER": 2
+  },
   "error_notified": false
 }
