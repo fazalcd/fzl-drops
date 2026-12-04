@@ -19,7 +19,7 @@
     "NTAP": 2,
     "NVDA": 8,
     "ORCL": 8,
-    "PATH": 6,
+    "PATH": 7,
     "QCOM": 3,
     "QQQ": 2,
     "RGTI": 4,
@@ -42,7 +42,8 @@
     "NET": 2,
     "SPY": 1,
     "VOO": 1,
-    "ZS": 2
+    "ZS": 2,
+    "NKE": 1
   },
   "error_notified": false
 }
