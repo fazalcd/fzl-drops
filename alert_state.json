@@ -20,7 +20,7 @@
     "NVDA": 8,
     "ORCL": 9,
     "PATH": 11,
-    "QCOM": 3,
+    "QCOM": 4,
     "QQQ": 2,
     "RGTI": 11,
     "RKLB": 6,
@@ -47,7 +47,8 @@
     "NOW": 3,
     "VVX": 1,
     "PANW": 1,
-    "UBER": 1
+    "UBER": 1,
+    "BB": 1
   },
   "error_notified": false
 }
