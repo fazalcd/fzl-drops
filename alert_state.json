@@ -43,7 +43,8 @@
     "SPY": 1,
     "VOO": 1,
     "ZS": 2,
-    "NKE": 1
+    "NKE": 1,
+    "NOW": 1
   },
   "error_notified": false
 }
