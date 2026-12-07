@@ -12,15 +12,15 @@
     "CLYM": 3,
     "CRWD": 7,
     "DAL": 2,
-    "DDOG": 2,
+    "DDOG": 3,
     "GEV": 7,
     "INTC": 6,
     "IRDM": 1,
-    "MP": 3,
+    "MP": 4,
     "MRVL": 7,
     "MU": 9,
     "NEM": 2,
-    "NET": 3,
+    "NET": 4,
     "NOK": 2,
     "NTAP": 1,
     "NVDA": 8,
@@ -41,7 +41,9 @@
     "LHX": 1,
     "PATH": 3,
     "PANW": 3,
-    "CMC": 2
+    "CMC": 2,
+    "IOT": 1,
+    "NKE": 1
   },
   "error_notified": false
 }
