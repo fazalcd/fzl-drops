@@ -11,7 +11,7 @@
     "CEG": 2,
     "CLYM": 3,
     "CRWD": 4,
-    "DAL": 1,
+    "DAL": 2,
     "DDOG": 2,
     "GEV": 7,
     "INTC": 6,
@@ -39,7 +39,7 @@
     "VVX": 1,
     "ZS": 4,
     "LHX": 1,
-    "PATH": 1
+    "PATH": 2
   },
   "error_notified": false
 }
