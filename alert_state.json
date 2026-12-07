@@ -10,7 +10,7 @@
     "BB": 2,
     "CEG": 2,
     "CLYM": 3,
-    "CRWD": 4,
+    "CRWD": 5,
     "DAL": 2,
     "DDOG": 2,
     "GEV": 7,
@@ -37,9 +37,10 @@
     "TEM": 3,
     "VST": 4,
     "VVX": 1,
-    "ZS": 4,
+    "ZS": 5,
     "LHX": 1,
-    "PATH": 2
+    "PATH": 2,
+    "PANW": 1
   },
   "error_notified": false
 }
