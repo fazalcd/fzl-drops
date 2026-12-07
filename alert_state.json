@@ -5,14 +5,14 @@
     "ANET": 3,
     "ARKK": 3,
     "ASTS": 3,
-    "AVAV": 4,
+    "AVAV": 5,
     "AVGO": 4,
     "BB": 3,
     "CEG": 2,
     "CLYM": 6,
     "CRWD": 7,
     "DAL": 2,
-    "DDOG": 4,
+    "DDOG": 5,
     "GEV": 7,
     "INTC": 6,
     "IRDM": 1,
@@ -47,7 +47,8 @@
     "RTX": 1,
     "SPY": 1,
     "VOO": 1,
-    "UBER": 1
+    "UBER": 1,
+    "NOW": 1
   },
   "error_notified": false
 }
