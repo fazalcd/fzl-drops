@@ -39,8 +39,9 @@
     "VVX": 1,
     "ZS": 5,
     "LHX": 1,
-    "PATH": 2,
-    "PANW": 1
+    "PATH": 3,
+    "PANW": 2,
+    "CMC": 2
   },
   "error_notified": false
 }
