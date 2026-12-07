@@ -9,7 +9,7 @@
     "AVGO": 4,
     "BB": 3,
     "CEG": 2,
-    "CLYM": 5,
+    "CLYM": 6,
     "CRWD": 7,
     "DAL": 2,
     "DDOG": 4,
@@ -38,7 +38,7 @@
     "VST": 4,
     "VVX": 1,
     "ZS": 7,
-    "LHX": 1,
+    "LHX": 2,
     "PATH": 3,
     "PANW": 3,
     "CMC": 2,
@@ -46,7 +46,8 @@
     "NKE": 1,
     "RTX": 1,
     "SPY": 1,
-    "VOO": 1
+    "VOO": 1,
+    "UBER": 1
   },
   "error_notified": false
 }
