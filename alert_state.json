@@ -2,7 +2,7 @@
   "date": "2026-12-08",
   "tiers": {
     "ASTS": 3,
-    "CLYM": 7,
+    "CLYM": 8,
     "MP": 4,
     "RGTI": 4,
     "SMCI": 7,
@@ -11,7 +11,7 @@
     "AMD": 2,
     "GEV": 1,
     "SNDK": 4,
-    "CMC": 1,
+    "CMC": 2,
     "DAL": 2,
     "INTC": 2,
     "MU": 2,
