@@ -3,14 +3,19 @@
   "tiers": {
     "ASTS": 3,
     "CLYM": 6,
-    "MP": 1,
+    "MP": 3,
     "RGTI": 4,
-    "SMCI": 1,
+    "SMCI": 2,
     "UBER": 2,
     "VST": 1,
     "AMD": 1,
     "GEV": 1,
-    "SNDK": 1
+    "SNDK": 2,
+    "CMC": 1,
+    "DAL": 1,
+    "INTC": 1,
+    "MU": 1,
+    "SYM": 1
   },
   "error_notified": false
 }
