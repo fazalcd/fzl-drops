@@ -5,7 +5,7 @@
     "CLYM": 7,
     "MP": 4,
     "RGTI": 4,
-    "SMCI": 4,
+    "SMCI": 6,
     "UBER": 2,
     "VST": 1,
     "AMD": 2,
@@ -18,7 +18,11 @@
     "SYM": 2,
     "CEG": 2,
     "GOOG": 1,
-    "GOOGL": 1
+    "GOOGL": 1,
+    "AVGO": 1,
+    "MRVL": 1,
+    "NVDA": 1,
+    "TEM": 1
   },
   "error_notified": false
 }
