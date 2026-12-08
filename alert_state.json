@@ -1,5 +1,13 @@
 {
   "date": "2026-12-08",
-  "tiers": {},
+  "tiers": {
+    "ASTS": 3,
+    "CLYM": 3,
+    "MP": 1,
+    "RGTI": 4,
+    "SMCI": 1,
+    "UBER": 2,
+    "VST": 1
+  },
   "error_notified": false
 }
