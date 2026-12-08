@@ -5,17 +5,18 @@
     "CLYM": 6,
     "MP": 3,
     "RGTI": 4,
-    "SMCI": 2,
+    "SMCI": 4,
     "UBER": 2,
     "VST": 1,
-    "AMD": 1,
+    "AMD": 2,
     "GEV": 1,
-    "SNDK": 2,
+    "SNDK": 3,
     "CMC": 1,
     "DAL": 1,
-    "INTC": 1,
+    "INTC": 2,
     "MU": 1,
-    "SYM": 1
+    "SYM": 1,
+    "CEG": 1
   },
   "error_notified": false
 }
