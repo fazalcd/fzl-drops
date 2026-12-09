@@ -5,7 +5,7 @@
     "CRWD": 3,
     "IOT": 1,
     "MSFT": 3,
-    "NET": 4,
+    "NET": 5,
     "NOW": 1,
     "PANW": 3,
     "ZS": 3,
@@ -16,8 +16,10 @@
     "ASTS": 3,
     "META": 2,
     "GOOGL": 1,
-    "UBER": 1,
-    "SYM": 1
+    "UBER": 2,
+    "SYM": 1,
+    "LLY": 1,
+    "RGTI": 1
   },
   "error_notified": false
 }
