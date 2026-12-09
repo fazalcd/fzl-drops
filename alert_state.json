@@ -12,7 +12,9 @@
     "MH": 2,
     "PATH": 2,
     "BB": 2,
-    "DDOG": 2
+    "DDOG": 2,
+    "ASTS": 1,
+    "META": 1
   },
   "error_notified": false
 }
