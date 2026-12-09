@@ -10,13 +10,14 @@
     "PANW": 3,
     "ZS": 3,
     "MH": 2,
-    "PATH": 2,
+    "PATH": 3,
     "BB": 2,
     "DDOG": 2,
-    "ASTS": 2,
-    "META": 1,
+    "ASTS": 3,
+    "META": 2,
     "GOOGL": 1,
-    "UBER": 1
+    "UBER": 1,
+    "SYM": 1
   },
   "error_notified": false
 }
