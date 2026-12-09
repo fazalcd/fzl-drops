@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
   "tiers": {
-    "ADBE": 4,
+    "ADBE": 5,
     "CRWD": 3,
     "IOT": 2,
     "MSFT": 4,
@@ -22,7 +22,8 @@
     "RGTI": 1,
     "GOOG": 1,
     "AAPL": 1,
-    "AMZN": 1
+    "AMZN": 1,
+    "TEM": 1
   },
   "error_notified": false
 }
