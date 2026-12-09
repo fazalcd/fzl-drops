@@ -1,14 +1,16 @@
 {
   "date": "2026-12-09",
   "tiers": {
-    "ADBE": 3,
+    "ADBE": 4,
     "CRWD": 2,
     "IOT": 1,
-    "MSFT": 2,
+    "MSFT": 3,
     "NET": 3,
     "NOW": 1,
-    "PANW": 1,
-    "ZS": 2
+    "PANW": 2,
+    "ZS": 3,
+    "MH": 1,
+    "PATH": 1
   },
   "error_notified": false
 }
