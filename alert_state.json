@@ -7,14 +7,17 @@
     "CMC": 2,
     "GEV": 2,
     "GLD": 1,
-    "INTC": 1,
+    "INTC": 2,
     "MP": 2,
-    "NEM": 2,
+    "NEM": 3,
     "NOK": 1,
     "QCOM": 1,
     "SYM": 6,
-    "TEM": 3,
-    "VVX": 1
+    "TEM": 4,
+    "VVX": 1,
+    "IOT": 1,
+    "LLY": 1,
+    "NVDA": 1
   },
   "error_notified": false
 }
