@@ -20,7 +20,7 @@
     "NVDA": 4,
     "ARKK": 3,
     "GOOG": 2,
-    "GOOGL": 2,
+    "GOOGL": 3,
     "MH": 1,
     "NOW": 4,
     "PATH": 4,
@@ -32,7 +32,7 @@
     "VST": 2,
     "AMD": 4,
     "ASTS": 6,
-    "CRWD": 2,
+    "CRWD": 3,
     "NKE": 1,
     "SPY": 2,
     "SPYG": 2,
@@ -49,7 +49,7 @@
     "RGTI": 3,
     "ANET": 1,
     "DDOG": 1,
-    "MSFT": 1,
+    "MSFT": 2,
     "RKLB": 1
   },
   "error_notified": false
