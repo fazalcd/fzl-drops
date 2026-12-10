@@ -3,7 +3,7 @@
   "tiers": {
     "ADBE": 3,
     "CEG": 2,
-    "CLYM": 3,
+    "CLYM": 4,
     "CMC": 3,
     "GEV": 4,
     "GLD": 3,
@@ -19,7 +19,7 @@
     "LLY": 1,
     "NVDA": 4,
     "ARKK": 3,
-    "GOOG": 2,
+    "GOOG": 3,
     "GOOGL": 3,
     "MH": 1,
     "NOW": 4,
@@ -36,7 +36,7 @@
     "NKE": 1,
     "SPY": 2,
     "SPYG": 2,
-    "VOO": 1,
+    "VOO": 2,
     "ZS": 2,
     "AAPL": 2,
     "AMZN": 2,
@@ -50,7 +50,8 @@
     "ANET": 1,
     "DDOG": 1,
     "MSFT": 2,
-    "RKLB": 1
+    "RKLB": 1,
+    "ORCL": 1
   },
   "error_notified": false
 }
