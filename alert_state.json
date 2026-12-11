@@ -3,10 +3,10 @@
   "tiers": {
     "ADBE": 1,
     "ANET": 1,
-    "ASTS": 3,
+    "ASTS": 4,
     "BB": 1,
     "CRWD": 1,
-    "DDOG": 2,
+    "DDOG": 3,
     "GOOG": 2,
     "GOOGL": 2,
     "MRVL": 1,
@@ -21,8 +21,10 @@
     "ZS": 1,
     "CEG": 2,
     "IRDM": 1,
-    "MP": 2,
-    "VST": 1
+    "MP": 3,
+    "VST": 1,
+    "AVAV": 1,
+    "NOK": 1
   },
   "error_notified": false
 }
