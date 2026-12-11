@@ -6,7 +6,7 @@
     "ASTS": 4,
     "BB": 1,
     "CRWD": 1,
-    "DDOG": 3,
+    "DDOG": 4,
     "GOOG": 2,
     "GOOGL": 2,
     "MRVL": 1,
@@ -26,7 +26,7 @@
     "AVAV": 1,
     "NOK": 1,
     "IOT": 1,
-    "NET": 1
+    "NET": 2
   },
   "error_notified": false
 }
