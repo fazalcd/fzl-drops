@@ -26,7 +26,8 @@
     "AVAV": 2,
     "NOK": 1,
     "IOT": 1,
-    "NET": 2
+    "NET": 2,
+    "SYM": 1
   },
   "error_notified": false
 }
