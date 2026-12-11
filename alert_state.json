@@ -22,11 +22,11 @@
     "CEG": 2,
     "IRDM": 1,
     "MP": 3,
-    "VST": 2,
-    "AVAV": 2,
+    "VST": 3,
+    "AVAV": 3,
     "NOK": 1,
     "IOT": 1,
-    "NET": 2,
+    "NET": 3,
     "SYM": 1
   },
   "error_notified": false
