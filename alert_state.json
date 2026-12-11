@@ -7,18 +7,22 @@
     "BB": 1,
     "CRWD": 1,
     "DDOG": 2,
-    "GOOG": 1,
-    "GOOGL": 1,
+    "GOOG": 2,
+    "GOOGL": 2,
     "MRVL": 1,
-    "NOW": 1,
+    "NOW": 2,
     "NTAP": 2,
     "PATH": 2,
     "RGTI": 3,
-    "RKLB": 1,
+    "RKLB": 3,
     "SMCI": 3,
     "SNDK": 1,
     "TEM": 1,
-    "ZS": 1
+    "ZS": 1,
+    "CEG": 2,
+    "IRDM": 1,
+    "MP": 2,
+    "VST": 1
   },
   "error_notified": false
 }
