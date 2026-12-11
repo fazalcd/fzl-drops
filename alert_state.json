@@ -27,7 +27,8 @@
     "NOK": 1,
     "IOT": 1,
     "NET": 3,
-    "SYM": 1
+    "SYM": 1,
+    "NOC": 1
   },
   "error_notified": false
 }
