@@ -7,17 +7,20 @@
     "VVX": 6,
     "AVAV": 4,
     "DAL": 3,
-    "ASTS": 3,
+    "ASTS": 4,
     "GLD": 1,
     "SYM": 2,
-    "QCOM": 3,
+    "QCOM": 4,
     "CLYM": 1,
-    "META": 2,
-    "INTC": 2,
+    "META": 3,
+    "INTC": 3,
     "CMC": 1,
     "AAPL": 1,
     "MSFT": 1,
-    "NVDA": 1
+    "NVDA": 1,
+    "PANW": 1,
+    "RGTI": 2,
+    "SMH": 1
   },
   "error_notified": false
 }
