@@ -5,8 +5,11 @@
     "MP": 2,
     "NEM": 2,
     "VVX": 4,
-    "AVAV": 1,
-    "DAL": 1
+    "AVAV": 3,
+    "DAL": 2,
+    "ASTS": 1,
+    "GLD": 1,
+    "SYM": 1
   },
   "error_notified": false
 }
