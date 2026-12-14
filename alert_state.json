@@ -11,7 +11,8 @@
     "GLD": 1,
     "SYM": 1,
     "QCOM": 1,
-    "CLYM": 1
+    "CLYM": 1,
+    "META": 1
   },
   "error_notified": false
 }
