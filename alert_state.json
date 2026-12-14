@@ -10,7 +10,8 @@
     "ASTS": 2,
     "GLD": 1,
     "SYM": 1,
-    "QCOM": 1
+    "QCOM": 1,
+    "CLYM": 1
   },
   "error_notified": false
 }
