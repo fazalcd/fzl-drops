@@ -6,7 +6,7 @@
     "NEM": 3,
     "VVX": 6,
     "AVAV": 4,
-    "DAL": 3,
+    "DAL": 4,
     "ASTS": 4,
     "GLD": 1,
     "SYM": 2,
@@ -26,5 +26,5 @@
     "ZS": 1,
     "ADBE": 1
   },
-  "error_notified": false
+  "error_notified": true
 }
