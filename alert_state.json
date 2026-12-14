@@ -2,19 +2,22 @@
   "date": "2026-12-14",
   "tiers": {
     "LLY": 1,
-    "MP": 5,
-    "NEM": 2,
+    "MP": 6,
+    "NEM": 3,
     "VVX": 6,
     "AVAV": 3,
-    "DAL": 2,
-    "ASTS": 2,
+    "DAL": 3,
+    "ASTS": 3,
     "GLD": 1,
-    "SYM": 1,
-    "QCOM": 2,
+    "SYM": 2,
+    "QCOM": 3,
     "CLYM": 1,
     "META": 2,
-    "INTC": 1,
-    "CMC": 1
+    "INTC": 2,
+    "CMC": 1,
+    "AAPL": 1,
+    "MSFT": 1,
+    "NVDA": 1
   },
   "error_notified": false
 }
