@@ -1,5 +1,10 @@
 {
   "date": "2026-12-14",
-  "tiers": {},
+  "tiers": {
+    "LLY": 1,
+    "MP": 2,
+    "NEM": 2,
+    "VVX": 4
+  },
   "error_notified": false
 }
