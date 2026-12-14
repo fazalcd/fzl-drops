@@ -19,10 +19,11 @@
     "MSFT": 1,
     "NVDA": 1,
     "PANW": 1,
-    "RGTI": 2,
+    "RGTI": 3,
     "SMH": 1,
     "CRWD": 1,
-    "AMD": 1
+    "AMD": 1,
+    "ZS": 1
   },
   "error_notified": false
 }
