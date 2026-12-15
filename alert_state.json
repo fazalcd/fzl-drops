@@ -8,7 +8,7 @@
     "PATH": 1,
     "ZS": 1,
     "UBER": 2,
-    "ASTS": 2,
+    "ASTS": 3,
     "MP": 3,
     "VVX": 2,
     "NVDA": 2,
@@ -18,7 +18,9 @@
     "DAL": 1,
     "NKE": 2,
     "NOC": 1,
-    "RTX": 1
+    "RTX": 1,
+    "LLY": 1,
+    "MSFT": 1
   },
   "error_notified": false
 }
