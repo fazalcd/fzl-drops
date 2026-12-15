@@ -7,7 +7,10 @@
     "PANW": 1,
     "PATH": 1,
     "ZS": 1,
-    "UBER": 1
+    "UBER": 2,
+    "ASTS": 1,
+    "MP": 2,
+    "VVX": 1
   },
   "error_notified": false
 }
