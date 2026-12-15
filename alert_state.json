@@ -7,7 +7,7 @@
     "PANW": 1,
     "PATH": 2,
     "ZS": 1,
-    "UBER": 3,
+    "UBER": 4,
     "ASTS": 3,
     "MP": 3,
     "VVX": 2,
@@ -23,7 +23,7 @@
     "MSFT": 1,
     "GOOG": 1,
     "GOOGL": 1,
-    "AVAV": 1,
+    "AVAV": 2,
     "LHX": 1
   },
   "error_notified": false
