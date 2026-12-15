@@ -8,9 +8,11 @@
     "PATH": 1,
     "ZS": 1,
     "UBER": 2,
-    "ASTS": 1,
-    "MP": 2,
-    "VVX": 1
+    "ASTS": 2,
+    "MP": 3,
+    "VVX": 1,
+    "NVDA": 1,
+    "SNDK": 1
   },
   "error_notified": false
 }
