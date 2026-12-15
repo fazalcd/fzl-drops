@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
   "tiers": {
-    "ADBE": 2,
+    "ADBE": 3,
     "CRWD": 1,
     "NOW": 1,
     "PANW": 1,
@@ -10,9 +10,13 @@
     "UBER": 2,
     "ASTS": 2,
     "MP": 3,
-    "VVX": 1,
-    "NVDA": 1,
-    "SNDK": 1
+    "VVX": 2,
+    "NVDA": 2,
+    "SNDK": 2,
+    "AAPL": 1,
+    "CMC": 1,
+    "DAL": 1,
+    "NKE": 1
   },
   "error_notified": false
 }
