@@ -16,7 +16,9 @@
     "AAPL": 1,
     "CMC": 1,
     "DAL": 1,
-    "NKE": 1
+    "NKE": 1,
+    "NOC": 1,
+    "RTX": 1
   },
   "error_notified": false
 }
