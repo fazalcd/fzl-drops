@@ -1,5 +1,12 @@
 {
   "date": "2026-12-15",
-  "tiers": {},
+  "tiers": {
+    "ADBE": 2,
+    "CRWD": 1,
+    "NOW": 1,
+    "PANW": 1,
+    "PATH": 1,
+    "ZS": 1
+  },
   "error_notified": false
 }
