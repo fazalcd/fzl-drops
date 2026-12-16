@@ -7,7 +7,7 @@
     "CLYM": 1,
     "CMC": 2,
     "GLD": 2,
-    "IOT": 3,
+    "IOT": 4,
     "LHX": 2,
     "LLY": 1,
     "MH": 2,
@@ -15,18 +15,20 @@
     "NOC": 2,
     "RKLB": 9,
     "VVX": 2,
-    "ASTS": 2,
+    "ASTS": 4,
     "AVAV": 5,
     "DAL": 1,
-    "DDOG": 1,
+    "DDOG": 2,
     "MP": 3,
     "NOW": 3,
-    "RGTI": 3,
+    "RGTI": 4,
     "RTX": 2,
     "UBER": 2,
     "IRDM": 1,
     "PATH": 1,
-    "SYM": 1
+    "SYM": 2,
+    "GOOGL": 1,
+    "VST": 1
   },
   "error_notified": true
 }
