@@ -1,5 +1,20 @@
 {
   "date": "2026-12-16",
-  "tiers": {},
+  "tiers": {
+    "AAPL": 1,
+    "ADBE": 1,
+    "AMZN": 1,
+    "CLYM": 1,
+    "CMC": 1,
+    "GLD": 1,
+    "IOT": 1,
+    "LHX": 1,
+    "LLY": 1,
+    "MH": 1,
+    "NEM": 2,
+    "NOC": 1,
+    "RKLB": 3,
+    "VVX": 2
+  },
   "error_notified": true
 }
