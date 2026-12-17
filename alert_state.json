@@ -1,5 +1,7 @@
 {
   "date": "2026-12-17",
-  "tiers": {},
+  "tiers": {
+    "SYM": 1
+  },
   "error_notified": false
 }
