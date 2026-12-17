@@ -2,7 +2,8 @@
   "date": "2026-12-17",
   "tiers": {
     "SYM": 1,
-    "MH": 2
+    "MH": 2,
+    "LLY": 1
   },
   "error_notified": false
 }
