@@ -1,21 +1,24 @@
 {
   "date": "2026-12-18",
   "tiers": {
-    "AMD": 1,
+    "AMD": 2,
     "GLD": 1,
     "GOOG": 1,
     "GOOGL": 1,
-    "INTC": 2,
+    "INTC": 4,
     "LLY": 2,
-    "MU": 8,
+    "MU": 9,
     "NEM": 1,
     "NKE": 4,
     "QCOM": 1,
-    "SMH": 1,
-    "SNDK": 6,
+    "SMH": 2,
+    "SNDK": 9,
     "VVX": 2,
     "CLYM": 1,
-    "NVDA": 1
+    "NVDA": 1,
+    "AVGO": 1,
+    "MRVL": 3,
+    "SPMO": 1
   },
   "error_notified": false
 }
