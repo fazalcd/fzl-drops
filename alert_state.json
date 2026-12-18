@@ -14,13 +14,14 @@
     "SMH": 2,
     "SNDK": 10,
     "VVX": 2,
-    "CLYM": 3,
+    "CLYM": 4,
     "NVDA": 1,
     "AVGO": 1,
     "MRVL": 3,
     "SPMO": 1,
     "ASTS": 1,
-    "AVAV": 1
+    "AVAV": 1,
+    "NOW": 1
   },
   "error_notified": false
 }
