@@ -13,7 +13,9 @@
     "QCOM": 1,
     "SMH": 1,
     "SNDK": 6,
-    "VVX": 2
+    "VVX": 2,
+    "CLYM": 1,
+    "NVDA": 1
   },
   "error_notified": false
 }
