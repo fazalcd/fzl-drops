@@ -1,15 +1,17 @@
 {
   "date": "2026-12-21",
   "tiers": {
-    "CLYM": 1,
+    "CLYM": 2,
     "INTC": 3,
-    "MRVL": 1,
-    "MU": 1,
-    "QCOM": 2,
-    "SMH": 1,
-    "SNDK": 3,
-    "AMD": 2,
-    "LLY": 1
+    "MRVL": 2,
+    "MU": 2,
+    "QCOM": 3,
+    "SMH": 2,
+    "SNDK": 4,
+    "AMD": 3,
+    "LLY": 1,
+    "CRWD": 1,
+    "RGTI": 2
   },
   "error_notified": false
 }
