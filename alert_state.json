@@ -1,5 +1,13 @@
 {
   "date": "2026-12-21",
-  "tiers": {},
+  "tiers": {
+    "CLYM": 1,
+    "INTC": 2,
+    "MRVL": 1,
+    "MU": 1,
+    "QCOM": 1,
+    "SMH": 1,
+    "SNDK": 3
+  },
   "error_notified": false
 }
