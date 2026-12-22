@@ -18,13 +18,13 @@
     "MU": 4,
     "NET": 3,
     "NOK": 3,
-    "NVDA": 3,
+    "NVDA": 4,
     "ORCL": 2,
     "PANW": 1,
     "QCOM": 4,
     "QQQ": 1,
-    "RGTI": 6,
-    "RKLB": 5,
+    "RGTI": 8,
+    "RKLB": 6,
     "SMCI": 3,
     "SMH": 5,
     "SNDK": 6,
@@ -34,7 +34,8 @@
     "TEM": 2,
     "VST": 1,
     "ZS": 1,
-    "NTAP": 1
+    "NTAP": 1,
+    "NKE": 1
   },
   "error_notified": false
 }
