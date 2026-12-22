@@ -22,7 +22,7 @@
     "ORCL": 3,
     "PANW": 1,
     "QCOM": 4,
-    "QQQ": 1,
+    "QQQ": 2,
     "RGTI": 9,
     "RKLB": 8,
     "SMCI": 3,
@@ -37,7 +37,8 @@
     "NTAP": 1,
     "NKE": 1,
     "NOW": 1,
-    "PATH": 1
+    "PATH": 1,
+    "GOOGL": 1
   },
   "error_notified": false
 }
