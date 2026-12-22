@@ -19,12 +19,12 @@
     "NET": 3,
     "NOK": 3,
     "NVDA": 4,
-    "ORCL": 2,
+    "ORCL": 3,
     "PANW": 1,
     "QCOM": 4,
     "QQQ": 1,
     "RGTI": 8,
-    "RKLB": 6,
+    "RKLB": 7,
     "SMCI": 3,
     "SMH": 5,
     "SNDK": 6,
@@ -35,7 +35,9 @@
     "VST": 1,
     "ZS": 1,
     "NTAP": 1,
-    "NKE": 1
+    "NKE": 1,
+    "NOW": 1,
+    "PATH": 1
   },
   "error_notified": false
 }
