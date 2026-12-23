@@ -7,9 +7,11 @@
     "MU": 1,
     "NOW": 1,
     "ORCL": 1,
-    "RGTI": 1,
+    "RGTI": 4,
     "SNDK": 1,
-    "TEM": 1
+    "TEM": 3,
+    "CLYM": 3,
+    "PATH": 1
   },
   "error_notified": false
 }
