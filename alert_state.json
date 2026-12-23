@@ -1,5 +1,15 @@
 {
   "date": "2026-12-23",
-  "tiers": {},
+  "tiers": {
+    "INTC": 2,
+    "IOT": 1,
+    "MRVL": 1,
+    "MU": 1,
+    "NOW": 1,
+    "ORCL": 1,
+    "RGTI": 1,
+    "SNDK": 1,
+    "TEM": 1
+  },
   "error_notified": false
 }
