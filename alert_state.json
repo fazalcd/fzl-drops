@@ -7,16 +7,17 @@
     "MU": 1,
     "NOW": 1,
     "ORCL": 1,
-    "RGTI": 5,
+    "RGTI": 6,
     "SNDK": 2,
     "TEM": 4,
     "CLYM": 4,
     "PATH": 2,
-    "ASTS": 4,
+    "ASTS": 5,
     "DDOG": 1,
     "ADBE": 1,
     "META": 1,
-    "AVAV": 1
+    "AVAV": 1,
+    "SYM": 1
   },
   "error_notified": false
 }
