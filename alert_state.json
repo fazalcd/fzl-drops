@@ -1,26 +1,5 @@
 {
-  "date": "2026-12-23",
-  "tiers": {
-    "INTC": 2,
-    "IOT": 1,
-    "MRVL": 1,
-    "MU": 1,
-    "NOW": 1,
-    "ORCL": 1,
-    "RGTI": 6,
-    "SNDK": 2,
-    "TEM": 4,
-    "CLYM": 4,
-    "PATH": 2,
-    "ASTS": 5,
-    "DDOG": 1,
-    "ADBE": 1,
-    "META": 1,
-    "AVAV": 1,
-    "SYM": 1,
-    "VVX": 2,
-    "BB": 1,
-    "MP": 1
-  },
+  "date": "2026-12-24",
+  "tiers": {},
   "error_notified": false
 }
