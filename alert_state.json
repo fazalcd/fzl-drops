@@ -1,5 +1,8 @@
 {
   "date": "2026-12-24",
-  "tiers": {},
+  "tiers": {
+    "MP": 6,
+    "RKLB": 1
+  },
   "error_notified": false
 }
