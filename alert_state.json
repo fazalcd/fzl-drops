@@ -2,7 +2,9 @@
   "date": "2026-12-24",
   "tiers": {
     "MP": 6,
-    "RKLB": 1
+    "RKLB": 1,
+    "AVAV": 1,
+    "MRVL": 1
   },
   "error_notified": false
 }
