@@ -7,7 +7,8 @@
     "MRVL": 2,
     "ASTS": 2,
     "AMD": 1,
-    "INTC": 1
+    "INTC": 1,
+    "MU": 1
   },
-  "error_notified": false
+  "error_notified": true
 }
