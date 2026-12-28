@@ -3,7 +3,7 @@
   "tiers": {
     "AMD": 2,
     "ARKK": 2,
-    "ASTS": 5,
+    "ASTS": 6,
     "BB": 1,
     "CRWD": 1,
     "DDOG": 1,
@@ -21,7 +21,7 @@
     "ORCL": 3,
     "PATH": 2,
     "QCOM": 1,
-    "RGTI": 6,
+    "RGTI": 7,
     "RKLB": 4,
     "SMCI": 3,
     "SMH": 1,
@@ -36,7 +36,7 @@
     "INTC": 1,
     "NTAP": 3,
     "QQQ": 1,
-    "AVAV": 2,
+    "AVAV": 3,
     "VST": 1
   },
   "error_notified": false
