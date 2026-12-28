@@ -21,8 +21,8 @@
     "ORCL": 3,
     "PATH": 1,
     "QCOM": 1,
-    "RGTI": 5,
-    "RKLB": 3,
+    "RGTI": 6,
+    "RKLB": 4,
     "SMCI": 3,
     "SMH": 1,
     "SNDK": 3,
@@ -31,11 +31,13 @@
     "UBER": 1,
     "ZS": 1,
     "ADBE": 1,
-    "CEG": 1,
+    "CEG": 2,
     "CLYM": 2,
     "INTC": 1,
     "NTAP": 1,
-    "QQQ": 1
+    "QQQ": 1,
+    "AVAV": 2,
+    "VST": 1
   },
   "error_notified": false
 }
