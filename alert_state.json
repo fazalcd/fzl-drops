@@ -3,7 +3,7 @@
   "tiers": {
     "AMD": 2,
     "ARKK": 2,
-    "ASTS": 4,
+    "ASTS": 5,
     "BB": 1,
     "CRWD": 1,
     "DDOG": 1,
@@ -34,7 +34,7 @@
     "CEG": 2,
     "CLYM": 2,
     "INTC": 1,
-    "NTAP": 1,
+    "NTAP": 2,
     "QQQ": 1,
     "AVAV": 2,
     "VST": 1
