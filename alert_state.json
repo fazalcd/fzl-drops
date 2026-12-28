@@ -2,8 +2,8 @@
   "date": "2026-12-28",
   "tiers": {
     "AMD": 2,
-    "ARKK": 1,
-    "ASTS": 3,
+    "ARKK": 2,
+    "ASTS": 4,
     "BB": 1,
     "CRWD": 1,
     "DDOG": 1,
@@ -18,10 +18,10 @@
     "NOK": 1,
     "NOW": 1,
     "NVDA": 2,
-    "ORCL": 2,
+    "ORCL": 3,
     "PATH": 1,
     "QCOM": 1,
-    "RGTI": 3,
+    "RGTI": 5,
     "RKLB": 3,
     "SMCI": 3,
     "SMH": 1,
@@ -29,7 +29,13 @@
     "SYM": 1,
     "TEM": 2,
     "UBER": 1,
-    "ZS": 1
+    "ZS": 1,
+    "ADBE": 1,
+    "CEG": 1,
+    "CLYM": 2,
+    "INTC": 1,
+    "NTAP": 1,
+    "QQQ": 1
   },
   "error_notified": false
 }
