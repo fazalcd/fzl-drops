@@ -16,7 +16,8 @@
     "NEM": 1,
     "PATH": 1,
     "GLD": 1,
-    "NVDA": 1
+    "NVDA": 1,
+    "SYM": 1
   },
   "error_notified": false
 }
