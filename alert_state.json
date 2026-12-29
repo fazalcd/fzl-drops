@@ -4,7 +4,7 @@
     "MH": 1,
     "AMD": 1,
     "MRVL": 1,
-    "MU": 3,
+    "MU": 4,
     "SNDK": 1,
     "ADBE": 1,
     "INTC": 1,
@@ -17,7 +17,13 @@
     "PATH": 1,
     "GLD": 1,
     "NVDA": 1,
-    "SYM": 1
+    "SYM": 1,
+    "AVAV": 1,
+    "AVGO": 1,
+    "GEV": 1,
+    "QCOM": 1,
+    "SMCI": 1,
+    "TEM": 1
   },
   "error_notified": false
 }
