@@ -6,7 +6,9 @@
     "MRVL": 1,
     "MU": 2,
     "SNDK": 1,
-    "ADBE": 1
+    "ADBE": 1,
+    "INTC": 1,
+    "UBER": 1
   },
   "error_notified": false
 }
