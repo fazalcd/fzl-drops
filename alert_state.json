@@ -1,7 +1,11 @@
 {
   "date": "2026-12-29",
   "tiers": {
-    "MH": 1
+    "MH": 1,
+    "AMD": 1,
+    "MRVL": 1,
+    "MU": 1,
+    "SNDK": 1
   },
   "error_notified": false
 }
