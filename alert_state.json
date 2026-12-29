@@ -4,8 +4,9 @@
     "MH": 1,
     "AMD": 1,
     "MRVL": 1,
-    "MU": 1,
-    "SNDK": 1
+    "MU": 2,
+    "SNDK": 1,
+    "ADBE": 1
   },
   "error_notified": false
 }
