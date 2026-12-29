@@ -4,7 +4,7 @@
     "MH": 1,
     "AMD": 1,
     "MRVL": 1,
-    "MU": 2,
+    "MU": 3,
     "SNDK": 1,
     "ADBE": 1,
     "INTC": 1,
@@ -15,7 +15,8 @@
     "SMH": 1,
     "NEM": 1,
     "PATH": 1,
-    "GLD": 1
+    "GLD": 1,
+    "NVDA": 1
   },
   "error_notified": false
 }
