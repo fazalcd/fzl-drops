@@ -11,21 +11,22 @@
     "UBER": 2,
     "GOOG": 1,
     "GOOGL": 1,
-    "ORCL": 1,
+    "ORCL": 2,
     "SMH": 1,
     "NEM": 1,
     "PATH": 1,
     "GLD": 1,
     "NVDA": 1,
     "SYM": 1,
-    "AVAV": 1,
+    "AVAV": 2,
     "AVGO": 1,
     "GEV": 1,
     "QCOM": 1,
     "SMCI": 1,
     "TEM": 1,
     "ASTS": 1,
-    "META": 1
+    "META": 1,
+    "RKLB": 1
   },
   "error_notified": false
 }
