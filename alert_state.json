@@ -23,7 +23,9 @@
     "GEV": 1,
     "QCOM": 1,
     "SMCI": 1,
-    "TEM": 1
+    "TEM": 1,
+    "ASTS": 1,
+    "META": 1
   },
   "error_notified": false
 }
