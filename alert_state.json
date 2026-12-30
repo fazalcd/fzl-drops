@@ -3,22 +3,26 @@
   "tiers": {
     "ASTS": 6,
     "MP": 3,
-    "NVDA": 1,
+    "NVDA": 2,
     "RGTI": 1,
     "SYM": 2,
-    "CEG": 2,
+    "CEG": 3,
     "META": 1,
     "MH": 1,
     "NKE": 2,
     "CLYM": 3,
-    "CMC": 1,
+    "CMC": 2,
     "GOOG": 1,
     "GOOGL": 1,
     "MU": 1,
     "RKLB": 1,
     "VST": 2,
     "NEM": 1,
-    "QCOM": 1
+    "QCOM": 1,
+    "GEV": 1,
+    "INTC": 1,
+    "ORCL": 1,
+    "SMH": 1
   },
   "error_notified": false
 }
