@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "tiers": {
-    "ASTS": 3,
+    "ASTS": 4,
     "MP": 2,
     "NVDA": 1,
     "RGTI": 1,
@@ -10,7 +10,7 @@
     "META": 1,
     "MH": 1,
     "NKE": 1,
-    "CLYM": 1
+    "CLYM": 2
   },
   "error_notified": false
 }
