@@ -7,10 +7,10 @@
     "RGTI": 1,
     "SYM": 2,
     "CEG": 3,
-    "META": 1,
+    "META": 2,
     "MH": 1,
     "NKE": 2,
-    "CLYM": 3,
+    "CLYM": 4,
     "CMC": 2,
     "GOOG": 1,
     "GOOGL": 1,
@@ -26,7 +26,8 @@
     "AAPL": 1,
     "ADBE": 1,
     "SMCI": 1,
-    "UBER": 1
+    "UBER": 1,
+    "ARKK": 1
   },
   "error_notified": false
 }
