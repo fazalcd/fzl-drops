@@ -1,5 +1,11 @@
 {
   "date": "2026-12-30",
-  "tiers": {},
+  "tiers": {
+    "ASTS": 3,
+    "MP": 2,
+    "NVDA": 1,
+    "RGTI": 1,
+    "SYM": 1
+  },
   "error_notified": false
 }
