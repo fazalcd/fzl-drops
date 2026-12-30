@@ -11,7 +11,7 @@
     "MH": 2,
     "NKE": 2,
     "CLYM": 4,
-    "CMC": 2,
+    "CMC": 3,
     "GOOG": 1,
     "GOOGL": 1,
     "MU": 2,
@@ -37,7 +37,7 @@
     "QQQ": 1,
     "SPMO": 1,
     "SPY": 1,
-    "TEM": 1,
+    "TEM": 2,
     "VOO": 1
   },
   "error_notified": false
