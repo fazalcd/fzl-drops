@@ -2,21 +2,23 @@
   "date": "2026-12-30",
   "tiers": {
     "ASTS": 6,
-    "MP": 2,
+    "MP": 3,
     "NVDA": 1,
     "RGTI": 1,
     "SYM": 2,
     "CEG": 2,
     "META": 1,
     "MH": 1,
-    "NKE": 1,
+    "NKE": 2,
     "CLYM": 3,
     "CMC": 1,
     "GOOG": 1,
     "GOOGL": 1,
     "MU": 1,
     "RKLB": 1,
-    "VST": 1
+    "VST": 2,
+    "NEM": 1,
+    "QCOM": 1
   },
   "error_notified": false
 }
