@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "tiers": {
-    "ASTS": 6,
+    "ASTS": 7,
     "MP": 3,
     "NVDA": 2,
     "RGTI": 1,
@@ -15,14 +15,18 @@
     "GOOG": 1,
     "GOOGL": 1,
     "MU": 1,
-    "RKLB": 1,
+    "RKLB": 2,
     "VST": 2,
     "NEM": 1,
     "QCOM": 1,
     "GEV": 1,
     "INTC": 1,
     "ORCL": 1,
-    "SMH": 1
+    "SMH": 1,
+    "AAPL": 1,
+    "ADBE": 1,
+    "SMCI": 1,
+    "UBER": 1
   },
   "error_notified": false
 }
