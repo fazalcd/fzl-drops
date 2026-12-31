@@ -12,7 +12,7 @@
     "MRVL": 1,
     "MU": 1,
     "PATH": 1,
-    "SYM": 2,
+    "SYM": 3,
     "ASTS": 2,
     "AVAV": 2,
     "CMC": 1,
@@ -21,11 +21,12 @@
     "NOK": 1,
     "ORCL": 1,
     "RGTI": 3,
-    "RKLB": 1,
+    "RKLB": 2,
     "SMCI": 1,
     "SMH": 1,
     "TEM": 1,
-    "VVX": 1
+    "VVX": 1,
+    "NOW": 1
   },
   "error_notified": false
 }
