@@ -12,7 +12,7 @@
     "MRVL": 1,
     "MU": 1,
     "PATH": 2,
-    "SYM": 3,
+    "SYM": 4,
     "ASTS": 2,
     "AVAV": 2,
     "CMC": 1,
@@ -20,12 +20,12 @@
     "META": 1,
     "NOK": 1,
     "ORCL": 2,
-    "RGTI": 4,
+    "RGTI": 5,
     "RKLB": 2,
     "SMCI": 1,
     "SMH": 1,
     "TEM": 1,
-    "VVX": 1,
+    "VVX": 2,
     "NOW": 1,
     "ARKK": 1,
     "CEG": 1,
@@ -35,7 +35,12 @@
     "NVDA": 1,
     "QQQ": 1,
     "UBER": 1,
-    "VST": 1
+    "VST": 1,
+    "CRWD": 1,
+    "PANW": 1,
+    "SNDK": 1,
+    "SPYG": 1,
+    "ZS": 1
   },
   "error_notified": false
 }
