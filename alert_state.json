@@ -1,5 +1,18 @@
 {
   "date": "2026-12-31",
-  "tiers": {},
+  "tiers": {
+    "AMD": 1,
+    "ANET": 1,
+    "AVGO": 1,
+    "CLYM": 2,
+    "DAL": 3,
+    "GEV": 1,
+    "IOT": 1,
+    "MH": 1,
+    "MRVL": 1,
+    "MU": 1,
+    "PATH": 1,
+    "SYM": 1
+  },
   "error_notified": false
 }
