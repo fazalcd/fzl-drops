@@ -4,7 +4,7 @@
     "AMD": 1,
     "ANET": 1,
     "AVGO": 1,
-    "CLYM": 2,
+    "CLYM": 3,
     "DAL": 3,
     "GEV": 1,
     "IOT": 1,
@@ -12,7 +12,20 @@
     "MRVL": 1,
     "MU": 1,
     "PATH": 1,
-    "SYM": 1
+    "SYM": 1,
+    "ASTS": 2,
+    "AVAV": 1,
+    "CMC": 1,
+    "INTC": 1,
+    "META": 1,
+    "NOK": 1,
+    "ORCL": 1,
+    "RGTI": 3,
+    "RKLB": 1,
+    "SMCI": 1,
+    "SMH": 1,
+    "TEM": 1,
+    "VVX": 1
   },
   "error_notified": false
 }
